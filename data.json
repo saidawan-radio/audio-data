@@ -9299,6 +9299,26 @@
             "edit_date": "20261126-0602",
             "size": 9,
             "document_id": 5783059239408772242
+        },
+        "466": {
+            "id": "466",
+            "title": "چارۆکە کەی کۆڵی تۆ",
+            "performer": "Hasan Zirak",
+            "duration": 362,
+            "date": "20261202-1114",
+            "author_name": "Mohsen",
+            "channel": {
+                "id": 1917238138,
+                "username": "saidaWan",
+                "name": "سەیدەوان"
+            },
+            "msg_id": "693",
+            "message": "",
+            "filename": "466_saidaWan_Hasan-Zirak_20261202-1114.mp3",
+            "mime_type": "audio/mpeg",
+            "edit_date": "20261202-1202",
+            "size": 6,
+            "document_id": 5798449653418566689
         }
     },
     "map_msg_id": {
@@ -9766,9 +9786,10 @@
         "689": "462",
         "690": "463",
         "691": "464",
-        "692": "465"
+        "692": "465",
+        "693": "466"
     },
     "general_info": {
-        "last_internal_id": 465
+        "last_internal_id": 466
     }
 }
